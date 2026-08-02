@@ -24,7 +24,7 @@ PROJECT_ROOT = BASE_DIR.parent
 SECRET_KEY = 'django-insecure-ie7&l(*@nr@8c=u$4^f7p+keagknf)jqu&ren(xos&ujgi7z%p'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ["*", "localhost", "127.0.0.1", "testserver"]
 
@@ -135,8 +135,9 @@ STATICFILES_DIRS = [
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
-CORS_ALLOW_ALL_ORIGINS = True
-CORS_ALLOW_ALL_ORIGINS = True
+CORS_ALLOWED_ORIGINS = [
+    "https://bike-service-jsr.netlify.app",
+]
 
 CORS_ALLOW_HEADERS = [
     "authorization",
