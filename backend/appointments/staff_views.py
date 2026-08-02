@@ -82,3 +82,28 @@ class CompleteService(APIView):
         return Response(
             AppointmentSerializer(appointment).data
         )
+
+
+class UpdateParts(APIView):
+
+    permission_classes = [AllowAny]
+
+    def put(self, request, pk):
+
+        try:
+            appointment = Appointment.objects.get(pk=pk)
+
+        except Appointment.DoesNotExist:
+
+            return Response(
+                {"error": "Appointment not found"},
+                status=status.HTTP_404_NOT_FOUND
+            )
+
+        parts_used = request.data.get("parts_used", [])
+        appointment.parts_used = parts_used
+        appointment.save()
+
+        return Response(
+            AppointmentSerializer(appointment).data
+        )

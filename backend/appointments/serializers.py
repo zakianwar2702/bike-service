@@ -46,4 +46,5 @@ class AppointmentSerializer(serializers.ModelSerializer):
             "appointment_date",
             "time_slot",
             "status",
+            "parts_used",
         ]

@@ -17,6 +17,7 @@ from .staff_views import (
     StaffAssignedAppointments,
     StartService,
     CompleteService,
+    UpdateParts,
 )
 
 
@@ -75,5 +76,10 @@ urlpatterns = [
     path(
         "staff/complete/<int:pk>/",
         CompleteService.as_view(),
+    ),
+
+    path(
+        "staff/parts/<int:pk>/",
+        UpdateParts.as_view(),
     ),
 ]
