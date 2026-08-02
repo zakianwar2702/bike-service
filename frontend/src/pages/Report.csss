@@ -1,0 +1,440 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#eef5ff,#dbeafe,#f8fbff);
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.reports-container{
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.reports-title{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:#1e3a8a;
+
+    margin-bottom:35px;
+
+}
+
+/* =========================
+   SUMMARY GRID
+========================= */
+
+.summary-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:22px;
+
+    margin-bottom:35px;
+
+}
+
+/* =========================
+   SUMMARY CARD
+========================= */
+
+.summary-card{
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    border-radius:20px;
+
+    padding:28px;
+
+    box-shadow:0 10px 30px rgba(37,99,235,.12);
+
+    transition:.35s;
+
+}
+
+.summary-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 40px rgba(37,99,235,.18);
+
+}
+
+.summary-card h2{
+
+    color:#2563eb;
+
+    font-size:34px;
+
+    margin-bottom:10px;
+
+}
+
+.summary-card p{
+
+    color:#64748b;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+.revenue-card h2{
+
+    color:#16a34a;
+
+}/* =========================
+   CHART GRID
+========================= */
+
+.charts-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(480px,1fr));
+
+    gap:30px;
+
+    margin-bottom:40px;
+
+}
+
+/* =========================
+   CHART CARD
+========================= */
+
+.chart-card{
+
+    background:rgba(255,255,255,.78);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    box-shadow:0 12px 30px rgba(37,99,235,.12);
+
+    transition:.35s;
+
+}
+
+.chart-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 42px rgba(37,99,235,.18);
+
+}
+
+.chart-card h2{
+
+    color:#1d4ed8;
+
+    margin-bottom:25px;
+
+    font-size:24px;
+
+    font-weight:600;
+
+    text-align:center;
+
+}
+
+/* =========================
+   TABLE CARD
+========================= */
+
+.table-card{
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    border:1px solid rgba(255,255,255,.45);
+
+    box-shadow:0 12px 30px rgba(37,99,235,.12);
+
+}
+
+.table-card h2{
+
+    color:#1d4ed8;
+
+    margin-bottom:25px;
+
+    font-size:24px;
+
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-card table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.table-card thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.table-card th{
+
+    padding:16px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    text-align:left;
+
+}
+
+.table-card td{
+
+    padding:16px;
+
+    border-bottom:1px solid #e5e7eb;
+
+    color:#475569;
+
+    font-size:15px;
+
+}
+
+.table-card tbody tr{
+
+    transition:.25s;
+
+}
+
+.table-card tbody tr:hover{
+
+    background:#eff6ff;
+
+}
+/* =========================
+   RECHARTS
+========================= */
+
+.recharts-wrapper{
+    font-size:14px;
+}
+
+.recharts-legend-wrapper{
+    padding-top:10px !important;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty-message{
+
+    background:rgba(255,255,255,.8);
+
+    backdrop-filter:blur(12px);
+
+    padding:30px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:18px;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.10);
+
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#edf4ff;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#3b82f6;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#2563eb;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width:1024px){
+
+    .reports-container{
+        padding:25px;
+    }
+
+    .charts-grid{
+        grid-template-columns:1fr;
+    }
+
+    .summary-card h2{
+        font-size:30px;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    .reports-container{
+        padding:18px;
+    }
+
+    .reports-title{
+
+        font-size:30px;
+
+        text-align:center;
+
+        margin-bottom:25px;
+
+    }
+
+    .summary-grid{
+
+        grid-template-columns:1fr;
+
+        gap:16px;
+
+    }
+
+    .summary-card{
+
+        padding:22px;
+
+    }
+
+    .summary-card h2{
+
+        font-size:28px;
+
+    }
+
+    .summary-card p{
+
+        font-size:15px;
+
+    }
+
+    .charts-grid{
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+
+    }
+
+    .chart-card{
+
+        padding:18px;
+
+        overflow-x:auto;
+
+    }
+
+    .chart-card h2{
+
+        font-size:20px;
+
+    }
+
+    .table-card{
+
+        padding:18px;
+
+        overflow-x:auto;
+
+    }
+
+    .table-card table{
+
+        min-width:600px;
+
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width:480px){
+
+    .reports-title{
+        font-size:26px;
+    }
+
+    .summary-card{
+        border-radius:16px;
+    }
+
+    .chart-card{
+        border-radius:16px;
+    }
+
+    .table-card{
+        border-radius:16px;
+    }
+
+}

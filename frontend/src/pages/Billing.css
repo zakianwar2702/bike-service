@@ -1,0 +1,317 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #eef5ff,
+        #dbeafe,
+        #f8fbff
+    );
+
+}
+
+
+
+/* ==========================
+   CONTAINER
+========================== */
+
+
+.billing-container{
+
+    min-height:100vh;
+
+    padding:40px;
+
+}
+
+
+
+.billing-container h1{
+
+    color:#1e3a8a;
+
+    font-size:38px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+/* ==========================
+   BILL GRID
+========================== */
+
+
+.bill-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:25px;
+
+}
+
+
+
+/* ==========================
+   BILL CARD
+========================== */
+
+
+.bill-card{
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    border:1px solid rgba(255,255,255,.45);
+
+    box-shadow:
+    0 12px 30px rgba(37,99,235,.12);
+
+    transition:.35s;
+
+}
+
+
+
+.bill-card:hover{
+
+    transform:translateY(-7px);
+
+    box-shadow:
+    0 20px 45px rgba(37,99,235,.18);
+
+}
+
+
+
+/* ==========================
+   HEADER
+========================== */
+
+
+.bill-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.bill-header h2{
+
+    color:#1e3a8a;
+
+    font-size:22px;
+
+}
+
+
+
+.bill-header span{
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:7px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+}
+/* ==========================
+   BILL DETAILS
+========================== */
+
+
+.bill-details p{
+
+    color:#475569;
+
+    margin:12px 0;
+
+    font-size:15px;
+
+    line-height:1.5;
+
+}
+
+
+
+.bill-details strong{
+
+    color:#1e3a8a;
+
+}
+
+
+
+/* ==========================
+   TOTAL
+========================== */
+
+
+.bill-total{
+
+    margin-top:25px;
+
+    padding-top:18px;
+
+    border-top:1px solid #e2e8f0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:#475569;
+
+    font-size:17px;
+
+}
+
+
+
+.bill-total strong{
+
+    color:#16a34a;
+
+    font-size:24px;
+
+}
+
+
+
+/* ==========================
+   EMPTY CARD
+========================== */
+
+
+.empty-card{
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(15px);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 12px 30px rgba(37,99,235,.12);
+
+}
+
+
+
+.empty-card h2{
+
+    color:#1e3a8a;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.empty-card p{
+
+    color:#64748b;
+
+}
+
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+
+@media(max-width:768px){
+
+
+    .billing-container{
+
+        padding:18px;
+
+    }
+
+
+    .billing-container h1{
+
+        text-align:center;
+
+        font-size:30px;
+
+    }
+
+
+    .bill-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .bill-card{
+
+        padding:20px;
+
+        border-radius:16px;
+
+    }
+
+
+    .bill-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:12px;
+
+    }
+
+
+    .bill-total{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:8px;
+
+    }
+
+
+}
